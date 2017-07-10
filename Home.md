@@ -1,11 +1,12 @@
+![css盒模型](https://github.com/succ123/CSSAbstract/blob/master/imgs/boxdim.png)
 ### box-sizing
 * content-box
 * border-box
 ### background-clip 
-* when border-color 有透明度需要注意
+* when border-color 有透明度需要注意[demo](http://htmlpreview.github.io/https://github.com/succ123/CSSAbstract/blob/master/demos/boxModel.html)
 ### set percent value of margin and padding
 * refer to width of containing block
-* margin-top and margin-bottom have no effect on non-replaced inline elements..
+* margin-top and margin-bottom have no effect on non-replaced inline elements.
 ### containing block  
 * If the element's position is 'relative' or 'static', the containing block is formed by the content edge of the nearest block container ancestor box(display:block, bfc);   
 * If the element has 'position: fixed', the containg block is established by the viewport。  
