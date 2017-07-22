@@ -1,3 +1,8 @@
+A float is a box that is shifted to the left or right on the current line. The most interesting characteristic of a float (or "floated" or "floating" box) is that content may flow along its side (or be prohibited from doing so by the 'clear' property). Content flows down the right side of a left-floated box and down the left side of a right-floated box. The following is an introduction to float positioning and content flow; the exact rules governing float behavior are given in the description of the 'float' property.
+
+A floated box is shifted to the left or right until its outer edge touches the containing block edge or the outer edge of another float. If there is a line box, the outer top of the floated box is aligned with the top of the current line box.
+
+If there is not enough horizontal room for the float, it is shifted downward until either it fits or there are no more floats present.
 * if 'float' has a value other than 'none', the box is floated and 'display' is set (change inline to block)
 * The left outer edge of a left-floating box may not be to the left of the left edge of its containing block. 
 * A floating box's outer top may not be higher than the top of its containing block.
